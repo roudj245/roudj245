@@ -1,13 +1,13 @@
+
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:e96c4c,50:f5a623,100:f9ca24&height=220&section=header&text=Roudj%20Abdelghani&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Web%20Developer&descAlignY=60&descSize=20&animation=fadeIn" width="100%"/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=F5A623&center=true&vCenter=true&width=760&lines=2nd+Year+Student+at+ESI+Algiers;Full+Stack+Web+Developer;Next.js+%7C+FastAPI+%7C+TypeScript;Currently+learning+LangChain+%26+RAG;Open+to+Freelance+%26+Collaborations" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=F5A623&center=true&vCenter=true&width=760&lines=1CS+Student+at+ESI+Algiers;Full+Stack+Web+Developer;Next.js+%7C+NestJS+%7C+Django;React+%7C+TypeScript+%7C+Python;Open+to+Freelance+%26+Collaborations" alt="Typing SVG" />
 </a>
 
-<br/>
-<br/>
+<br/><br/>
 
 <img src="https://img.shields.io/badge/School-ESI%20Algiers-f5a623?style=for-the-badge&labelColor=1a1a2e&color=f9ca24"/>
 <img src="https://img.shields.io/badge/Open%20to-Freelance%20%26%20Collaborations-2ea44f?style=for-the-badge&labelColor=1a1a2e"/>
@@ -24,13 +24,11 @@
 | --- | --- |
 | Name | **Roudj Abdelghani** |
 | Role | **Full Stack Web Developer** |
-| School | **ESI Algiers - 3rd Year Student** | 
-| Current Focus | **Learning LangChain** and **Exploring RAG with Python** |
-| Available For | **Freelance** and **Collaborations** |
+| School | **ESI Algiers - 1CS Student** |
+| Current Focus | **Full Stack Development & Software Engineering** |
+| Available For | **Freelance & Collaborations** |
 
 </div>
-
-
 
 ---
 
@@ -48,21 +46,30 @@
 
 ### Backend
 <p align="center">
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
+  <img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white"/>
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
   <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white"/>
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
 </p>
 
-### AI / ML
+### ORMs & Databases
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Drizzle%20ORM-C5F74F?style=for-the-badge&logo=drizzle&logoColor=black"/>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
+</p>
+
+### Programming Languages
+
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white"/>
-</p>
-
-### Other Languages
-<p align="center">
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
   <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white"/>
 </p>
 
 ---
@@ -82,8 +89,6 @@
 
 ---
 
----
-
 ## Get In Touch
 
 <div align="center">
@@ -95,8 +100,7 @@
   <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-<br/>
-<br/>
+<br/><br/>
 
 <img src="https://img.shields.io/badge/Available%20for-Freelance%20%26%20Collaborations-F5A623?style=for-the-badge&labelColor=1a1a2e"/>
 
